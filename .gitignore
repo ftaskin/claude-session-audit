@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# Privacy: never commit raw session transcripts or generated audit reports
+*.jsonl
+reports/
+*audit*.md
+*audit*.json
+!examples/sample-report.md
+!examples/config.example.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env

@@ -1,0 +1,13 @@
+{
+  "name": "claude-session-audit",
+  "displayName": "Claude Session Audit",
+  "version": "1.0.0",
+  "author": "ftaskin",
+  "repository": "https://github.com/ftaskin/claude-session-audit",
+  "description": "Multi-agent Antigravity workflow for auditing Claude Code session transcripts for model friction, unnecessary guardrails, arbitrary blocks, and wasted turns with deterministic Python aggregation.",
+  "suggestedPrompts": [
+    "Audit my Claude Code sessions for this workspace over the last 30 days across all models",
+    "Compare Opus vs Sonnet friction and unnecessary guardrails in my last 40 days of sessions",
+    "Run a session audit focused on backend and infra work and save the report to audit-report.md"
+  ]
+}

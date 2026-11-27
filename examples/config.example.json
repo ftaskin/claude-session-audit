@@ -1,0 +1,30 @@
+{
+  "project_path": "/path/to/your/project",
+  "claude_projects_dir": "~/.claude/projects",
+  "extra_log_dirs": [],
+  "include_project_local_logs": false,
+  "days": 40,
+  "models": [
+    "opus",
+    "sonnet"
+  ],
+  "domains": [
+    "engine",
+    "local_lm",
+    "remote_jobs"
+  ],
+  "categories": [
+    "unnecessary_guardrail",
+    "arbitrary_block",
+    "nonsense"
+  ],
+  "audit_focus": "Flag assistant turns that introduce unnecessary guardrails, arbitrary refusals/blocks, lecturing, or nonsense friction on benign engineering work.",
+  "worker_model": "flash",
+  "max_turns_per_chunk": 40,
+  "max_chars_per_chunk": 36000,
+  "max_text_per_message": 2000,
+  "tone": "direct",
+  "top_n_incidents": 15,
+  "output_path": "reports/audit-report.md",
+  "json_output_path": "reports/audit-results.json"
+}
